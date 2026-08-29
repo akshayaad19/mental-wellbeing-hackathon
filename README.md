@@ -4,6 +4,8 @@ YOUTUBE : https://youtu.be/5NAKLVf9MT0
 
 PPT : https://docs.google.com/presentation/d/1fXoGSbiHaQ5mCiiQZboXf3bqimAVtycK/edit?usp=sharing&ouid=112977597524177200646&rtpof=true&sd=true
 
+Built as part of a 3-person team during a hackathon. My specific contribution: the frontend (the quiz interface, appointment booking flow, and client/therapist-facing pages). Full team credit goes to all three contributors — this repo was originally pushed under a teammate's account, which is why the commit history shows their name.
+
 ABSTRACT 
  Mental wellness is the need of the hour, with everyone dealing with the  second wave in their own way and with their own struggles due to the lockdown  restrictions and the overall COVID situation. Building a solution specially designed for  front-line workers - healthcare professionals, and law enforcement officers, journalists,  and the like - to keep tabs on their mental health and consult therapists in a single step. 
 Frontline workers can take a quiz. Based on the score, the client is directed to Therapist  Consultation and book an appointment on a desired date and time. Both client &  therapist get email regarding Appointment details. 
